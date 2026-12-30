@@ -1,0 +1,26 @@
+:root { --papier: #f6f4ee; --inkt: #2e2c28; --zacht: #6d6960; --lijn: #d9d5c9; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: clamp(2.5rem, 7vw, 5rem) 1.25rem;
+  background: var(--papier);
+  color: var(--inkt);
+  font: 1.15rem/1.8 "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  text-align: center;
+}
+header, main { max-width: 60rem; margin-inline: auto; }
+.monogram { width: 6.5rem; height: auto; mix-blend-mode: multiply; opacity: .85; }
+h1 { margin: 1.5rem 0 0; font-weight: 400; font-size: clamp(2.2rem, 7vw, 3.6rem); letter-spacing: .12em; text-transform: uppercase; line-height: 1.2; }
+.naam { margin: .25rem 0; font-style: italic; font-size: 1.4rem; color: var(--zacht); }
+.data { margin: .5rem 0 0; color: var(--zacht); letter-spacing: .08em; }
+.data span { margin-inline: 1em; }
+figure { margin: clamp(2.5rem, 7vw, 4.5rem) 0; }
+figure img { display: block; width: 100%; height: auto; }
+.afscheid { font-size: 1.3rem; }
+.aanhef { font-style: italic; font-size: 1.7rem; margin: 0 0 1rem; }
+.familie ul { list-style: none; margin: 0; padding: 0; }
+.reacties { max-width: 34rem; margin: 4rem auto 0; padding-top: 2.5rem; border-top: 1px solid var(--lijn); }
+h2 { font-weight: 400; font-size: .9rem; letter-spacing: .2em; text-transform: uppercase; color: var(--zacht); }
+blockquote { margin: 0; }
+blockquote footer { color: var(--zacht); font-size: .95rem; font-style: italic; }
+@media (max-width: 40rem) { .afscheid br { display: none; } }
